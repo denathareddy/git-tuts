@@ -1,0 +1,1 @@
+print('denatha + entri course')
